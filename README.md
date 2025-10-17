@@ -1,0 +1,1 @@
+These are among the resources I used to complete two courses in linear models and ANOVA (Analysis of Varience) at the university of Linköping. Courses 732G53 and 732G54. Other course materials were provided, however, this is simply cheat sheets.
